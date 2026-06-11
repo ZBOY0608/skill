@@ -1,0 +1,4 @@
+display_name: Weekly Lit Review
+short_description: Weekly literature search and review with Zotero
+default_prompt: |
+  Search PubMed and Tavily for weekly literature, import to Zotero, and generate a Chinese Q1-Q4 critical review report. Replace the search terms and prompts in the config to adapt to any research field.

@@ -1,0 +1,73 @@
+{
+    "_comment": "=== USER-CONFIGURABLE SETTINGS - Edit these for your research field ===",
+
+    "tavily_api_key": "YOUR_TAVILY_API_KEY",
+    "zotero_api_key": "YOUR_ZOTERO_API_KEY",
+    "zotero_user_id": "YOUR_ZOTERO_USER_ID",
+
+    "papers_per_section": 3,
+    "max_years_back": 5,
+
+    "high_if_journals": [
+        "nature", "nat med", "nat commun", "nat microbiol", "nat rev",
+        "science", "sci adv", "sci transl med",
+        "cell", "cell host microbe", "cell rep",
+        "lancet", "lancet infect dis", "lancet microbe", "lancet glob health",
+        "bmj", "bmj glob health", "bmj public health",
+        "nejm", "new engl j med", "jama", "jama netw open",
+        "plos med", "plos biol", "plos pathog", "plos negl trop dis",
+        "mbio", "elife", "p natl acad sci", "pnas",
+        "trends parasitol", "trends microbiol", "curr biol",
+        "emerg infect dis", "emerg microbes infect", "clin infect dis",
+        "annu rev", "microbiome", "front immunol", "front microbiol",
+        "parasite vector", "malaria j", "am j trop med hyg",
+        "eurosurveillance", "int j infect dis", "j travel med"
+    ],
+
+    "relevance_keywords": [
+        "dengue", "denv", "zikv", "zika", "chikungunya", "chikv",
+        "yellow fever", "japanese encephalitis", "west nile", "wnv",
+        "wolbachia", "plasmodium", "malaria",
+        "mosquito", "aedes", "anopheles", "culex",
+        "arbovirus", "flavivirus", "alphavirus",
+        "vector-borne", "vector control", "gene drive",
+        "symbiont", "endosymbiont", "microbiome"
+    ],
+
+    "zotero_collections": {
+        "s1": "YOUR_ZOTERO_COLLECTION_KEY_1",
+        "s2": "YOUR_ZOTERO_COLLECTION_KEY_2",
+        "s3": "YOUR_ZOTERO_COLLECTION_KEY_3",
+        "weekly": "YOUR_ZOTERO_WEEKLY_COLLECTION_KEY"
+    },
+
+    "sections": [
+        {
+            "key": "s1",
+            "name": "Section 1: Your First Topic",
+            "queries": [
+                "keyword1 keyword2 specific mechanism 2025 2026 Nature Science",
+                "keyword1 keyword3 interaction high impact journal 2025",
+                "keyword1 keyword4 inhibition molecular mechanism 2025"
+            ]
+        },
+        {
+            "key": "s2",
+            "name": "Section 2: Your Second Topic",
+            "queries": [
+                "keyword5 vaccine clinical trial Lancet NEJM 2025 2026",
+                "keyword5 therapeutic drug development 2025 2026",
+                "keyword5 control strategy field trial 2025 2026"
+            ]
+        },
+        {
+            "key": "s3",
+            "name": "Section 3: Your Third Topic",
+            "queries": [
+                "keyword6 emerging outbreak Nature Lancet 2025 2026",
+                "keyword7 clinical trial Lancet NEJM Nature 2025",
+                "keyword8 surveillance epidemiology 2025 2026"
+            ]
+        }
+    ]
+}

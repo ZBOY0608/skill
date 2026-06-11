@@ -1,0 +1,67 @@
+{
+    "_comment": "Working example: Mosquito-borne disease literature search config",
+    "tavily_api_key": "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",
+    "zotero_api_key": "MqEB7SV3KfjFfNcUSkU72hjU",
+    "zotero_user_id": "17113832",
+    "papers_per_section": 3,
+    "max_years_back": 5,
+    "report_title_prefix": "Mosquito-Borne Disease Weekly Review",
+    "high_if_journals": [
+        "nature", "nat med", "nat commun", "nat microbiol", "nat rev",
+        "science", "sci adv", "sci transl med",
+        "cell", "cell host microbe", "cell rep",
+        "lancet", "lancet infect dis", "lancet microbe", "lancet glob health",
+        "bmj", "bmj glob health",
+        "nejm", "new engl j med", "jama",
+        "plos med", "plos biol", "plos pathog", "plos negl trop dis",
+        "mbio", "elife", "p natl acad sci", "pnas",
+        "trends parasitol", "trends microbiol", "curr biol",
+        "emerg infect dis", "emerg microbes infect", "clin infect dis",
+        "annu rev", "microbiome", "front immunol", "front microbiol",
+        "eurosurveillance", "int j infect dis"
+    ],
+    "relevance_keywords": [
+        "dengue", "denv", "zikv", "zika", "chikungunya", "chikv",
+        "yellow fever", "japanese encephalitis", "west nile", "wnv",
+        "wolbachia", "plasmodium", "malaria",
+        "mosquito", "aedes", "anopheles", "culex",
+        "arbovirus", "flavivirus", "alphavirus",
+        "vector-borne", "vector control", "gene drive",
+        "symbiont", "endosymbiont"
+    ],
+    "zotero_collections": {
+        "s1": "FJCVEE76",
+        "s2": "BVEARDWD",
+        "s3": "BFP7NH2E",
+        "weekly": "46N6CTDU"
+    },
+    "sections": [
+        {
+            "key": "s1",
+            "name": "Wolbachia-DENV Interaction Mechanisms",
+            "queries": [
+                "Wolbachia dengue DENV blocking molecular mechanism Aedes aegypti 2025 2026",
+                "Wolbachia flavivirus inhibition host microRNA interaction mosquito 2025 2026",
+                "Wolbachia symbiont mosquito virus interaction mechanism Nature Science Cell 2025 2026"
+            ]
+        },
+        {
+            "key": "s2",
+            "name": "Dengue Prevention and Control Advances",
+            "queries": [
+                "dengue vaccine efficacy clinical trial Lancet NEJM Nature Medicine 2025 2026",
+                "dengue antiviral treatment therapeutic drug development candidate 2025 2026",
+                "dengue vector control Wolbachia field trial Aedes aegypti 2025 2026"
+            ]
+        },
+        {
+            "key": "s3",
+            "name": "Other Mosquito-Borne Disease Frontiers",
+            "queries": [
+                "Zika chikungunya Japanese encephalitis emerging mosquito-borne virus outbreak Nature Lancet 2025 2026",
+                "malaria vaccine clinical trial RTS,S R21 Plasmodium falciparum Lancet NEJM Nature 2025 2026",
+                "mosquito-borne arbovirus surveillance epidemiology gene drive 2025 2026"
+            ]
+        }
+    ]
+}
